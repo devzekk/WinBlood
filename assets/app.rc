@@ -1,0 +1,27 @@
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 0,9,1,0
+PRODUCTVERSION 0,9,1,0
+FILEOS 0x4
+FILETYPE 0x1
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904B0"
+        {
+            VALUE "CompanyName", "WinBlood"
+            VALUE "FileDescription", "WinBlood"
+            VALUE "FileVersion", "0.9.1"
+            VALUE "InternalName", "WinBlood"
+            VALUE "OriginalFilename", "WinBlood.exe"
+            VALUE "ProductName", "WinBlood"
+            VALUE "ProductVersion", "0.9.1"
+        }
+    }
+    BLOCK "VarFileInfo"
+    {
+        VALUE "Translation", 0x0409, 0x04B0
+    }
+}
